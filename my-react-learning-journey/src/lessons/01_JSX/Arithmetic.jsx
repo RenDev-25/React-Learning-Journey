@@ -1,4 +1,4 @@
-function Example3() {
+function Arithmetic() {
   const price = 500;
   const quantity = 3;
 
@@ -13,4 +13,4 @@ function Example3() {
   );
 }
 
-export default Example3;
+export default Arithmetic;

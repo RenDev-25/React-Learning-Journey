@@ -1,4 +1,4 @@
-function Example5() {
+function Literals() {
 
   const firstName = "Rennel";
   const lastName = "Senyahan";
@@ -10,4 +10,4 @@ function Example5() {
   );
 }
 
-export default Example5;
+export default Literals;

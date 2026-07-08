@@ -1,4 +1,4 @@
-function Example6() {
+function Fragments() {
 
   return (
     <>
@@ -8,4 +8,4 @@ function Example6() {
   );
 }
 
-export default Example6;
+export default Fragments;

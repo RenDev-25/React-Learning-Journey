@@ -1,5 +1,7 @@
 function Example4() {
 
+     {/* CALLING A FUNCTION */}
+     
   function greet() {
     return "Welcome to React!";
   }
