@@ -7,7 +7,7 @@ function BasicJSX() {
   );
 }
 
-export default Example1;
+export default BasicJSX;
 
 
 

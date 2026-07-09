@@ -1,15 +1,13 @@
-function Example9() {
+function Comments() {
 
   return (
 
     <div>
 
       {/* This is a heading */}
-
       <h1>React JSX Comments</h1>
 
       {/* This is a paragraph */}
-
       <p>Comments are not displayed in the browser.</p>
 
     </div>
@@ -18,4 +16,4 @@ function Example9() {
 
 }
 
-export default Example9;
+export default Comments;
