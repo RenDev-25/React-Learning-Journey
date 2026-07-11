@@ -2,12 +2,17 @@ import React from 'react';
 import "./App.css";
 import MultipleComponents from "./lessons/02_Components/MultipleComponents.jsx";
 
+
+    {/* =========PROPS LESSON========== */}
 import StringPass from "./lessons/03_Props/StringPass.jsx";
 import MultiProps from "./lessons/03_Props/MultiProps.jsx";
 import ReuseProps from "./lessons/03_Props/ReuseProps.jsx";
 import ProductCard from "./lessons/03_Props/ProductCard.jsx";
 import PropsDestructure from "./lessons/03_Props/PropsDestructure.jsx";
 import Greeting from "./lessons/03_Props/Greeting.jsx";
+import Status from "./lessons/03_Props/Status.jsx";
+import ArrayDestruct from "./lessons/03_Props/ArrayDestruct.jsx";
+import PropsChild from "./lessons/03_Props/PropsChild.jsx";
 
 function App() {
   return (
@@ -102,6 +107,24 @@ function App() {
           <div className="example-card">
             <Greeting firstName="Rennel"  lastName="Senyahan"/>
           </div>
+
+          <div className="example-card">
+              <Status isOnline={true}/>
+          </div>
+
+          <div className="example-card">
+              <ArrayDestruct items={["Apple", "Banana", "Orange"]} />
+          </div>
+
+
+          {/* PROPS CHILD */}
+         <div className="example-card">
+            <PropsChild>
+              <h1>Welcome</h1>
+              <p>This is all about Props Child.</p>
+            </PropsChild>
+         </div>
+
 
 
       </section>

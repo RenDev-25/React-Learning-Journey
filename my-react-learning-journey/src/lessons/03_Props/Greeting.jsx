@@ -7,4 +7,4 @@ function Greeting({ firstName, lastName }) {
   );
 }
 
-export default Greeting;
+export default Greeting; 
