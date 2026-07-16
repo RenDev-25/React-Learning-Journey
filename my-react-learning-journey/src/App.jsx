@@ -3,7 +3,7 @@ import "./App.css";
 import MultipleComponents from "./lessons/02_Components/MultipleComponents.jsx";
 
 
-    {/* =========PROPS LESSON========== */}
+    {/*========= P R O P S   L E S S O N ========== */}
 import StringPass from "./lessons/03_Props/StringPass.jsx";
 import MultiProps from "./lessons/03_Props/MultiProps.jsx";
 import ReuseProps from "./lessons/03_Props/ReuseProps.jsx";
@@ -13,6 +13,16 @@ import Greeting from "./lessons/03_Props/Greeting.jsx";
 import Status from "./lessons/03_Props/Status.jsx";
 import ArrayDestruct from "./lessons/03_Props/ArrayDestruct.jsx";
 import PropsChild from "./lessons/03_Props/PropsChild.jsx";
+import DefaultProps from './lessons/03_Props/DefaultProps.jsx';
+import DefaultProps2 from './lessons/03_Props/DefaultProps2.jsx';
+
+{/* ========= E N D   O F   P R O P S   L E S S O N ========== */}
+
+import {
+  ClickEvent, EventWithArgument, MultipleArguments, EventObject, ArgumentEvent
+} from "./lessons/04_Events";
+
+
 
 function App() {
   return (
@@ -116,8 +126,7 @@ function App() {
               <ArrayDestruct items={["Apple", "Banana", "Orange"]} />
           </div>
 
-
-          {/* PROPS CHILD */}
+          {/* P R O P S   C H I L D */}
          <div className="example-card">
             <PropsChild>
               <h1>Welcome</h1>
@@ -125,9 +134,42 @@ function App() {
             </PropsChild>
          </div>
 
-
-
+          {/* These are default props examples*/}
+          <div className="example-card">
+            <DefaultProps/>
+            <DefaultProps2 name="MIXED PASSED PROPS" age={20}/>     {/* Mixing Passed Props and Default Props*/}  
+          </div>
       </section>
+
+
+
+
+      <section className= "lesson-section">
+           <h2>REACT EVENT HANDLING</h2>
+
+               <div className="example-card">
+                   <ClickEvent/>
+                </div> 
+
+               <div className="example-card">
+                   <ArgumentEvent/>
+                </div> 
+
+                <div className="example-card">
+                   <EventObject/>
+                </div> 
+
+                <div className="example-card">
+                   <EventWithArgument/>
+                </div> 
+
+                <div className="example-card">
+                   <MultipleArguments/>
+                </div> 
+      </section>
+
+
+
     </div>
   );
 }
